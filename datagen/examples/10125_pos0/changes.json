@@ -1,0 +1,107 @@
+{
+ "meta": {
+  "pair_id": "10125_pos0",
+  "plan_id": "10125",
+  "split": "train",
+  "positive": true,
+  "n_changes": 2,
+  "change_types": [
+   "partition_removed"
+  ],
+  "before": {
+   "profile": "clean",
+   "rotation_deg": 0.044,
+   "scale": 0.994,
+   "shift_px": [
+    -9.0,
+    -5.9
+   ],
+   "size": [
+    1400,
+    1654
+   ]
+  },
+  "after": {
+   "profile": "clean",
+   "rotation_deg": -0.904,
+   "scale": 0.9889,
+   "shift_px": [
+    -36.1,
+    -3.9
+   ],
+   "size": [
+    1400,
+    1654
+   ]
+  },
+  "transform_before_to_after": [
+   [
+    0.994766,
+    -0.016461,
+    -9.8968
+   ],
+   [
+    0.016461,
+    0.994766,
+    -5.100592
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "note": "bbox: [x0,y0,x1,y1] в пикселях соответствующей картинки; transform_before_to_after: 3x3, точки before -> after"
+ },
+ "changes": [
+  {
+   "id": 1,
+   "type": "partition_removed",
+   "object_type": "partition",
+   "operation": "removed",
+   "description_ru": "Перегородка удалена",
+   "uids_removed": [
+    "partition_4",
+    "door_5"
+   ],
+   "uids_added": [],
+   "uids_moved": [],
+   "bbox_before": [
+    801.3,
+    287.0,
+    819.4,
+    597.5
+   ],
+   "bbox_after": [
+    777.7,
+    293.6,
+    800.2,
+    602.8
+   ]
+  },
+  {
+   "id": 2,
+   "type": "partition_removed",
+   "object_type": "partition",
+   "operation": "removed",
+   "description_ru": "Перегородка удалена",
+   "uids_removed": [
+    "partition_new1"
+   ],
+   "uids_added": [],
+   "uids_moved": [],
+   "bbox_before": [
+    261.8,
+    624.9,
+    666.7,
+    635.7
+   ],
+   "bbox_after": [
+    240.0,
+    621.1,
+    643.0,
+    637.9
+   ]
+  }
+ ]
+}

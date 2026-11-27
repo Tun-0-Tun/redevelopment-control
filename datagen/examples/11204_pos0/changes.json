@@ -1,0 +1,86 @@
+{
+ "meta": {
+  "pair_id": "11204_pos0",
+  "plan_id": "11204",
+  "split": "val",
+  "positive": true,
+  "n_changes": 1,
+  "change_types": [
+   "annex_added"
+  ],
+  "before": {
+   "profile": "blur_jpeg",
+   "rotation_deg": -0.445,
+   "scale": 1.0007,
+   "shift_px": [
+    13.4,
+    5.4
+   ],
+   "size": [
+    1400,
+    903
+   ]
+  },
+  "after": {
+   "profile": "blur_jpeg",
+   "rotation_deg": -1.729,
+   "scale": 1.043,
+   "shift_px": [
+    -52.1,
+    -33.6
+   ],
+   "size": [
+    1400,
+    903
+   ]
+  },
+  "transform_before_to_after": [
+   [
+    1.042032,
+    -0.023364,
+    -84.875195
+   ],
+   [
+    0.023364,
+    1.042032,
+    -74.902116
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "note": "bbox: [x0,y0,x1,y1] в пикселях соответствующей картинки; transform_before_to_after: 3x3, точки before -> after"
+ },
+ "changes": [
+  {
+   "id": 1,
+   "type": "annex_added",
+   "object_type": "annex",
+   "operation": "added",
+   "description_ru": "Пристройка добавлена (CarPort)",
+   "uids_removed": [],
+   "uids_added": [
+    "outer_wall_8",
+    "outer_wall_9",
+    "outer_wall_10",
+    "room_1"
+   ],
+   "uids_moved": [],
+   "bbox_before": [
+    78.4,
+    436.7,
+    399.3,
+    836.6
+   ],
+   "bbox_after": [
+    -22.7,
+    382.6,
+    320.9,
+    805.5
+   ],
+   "annex_type": "CarPort"
+  }
+ ]
+}

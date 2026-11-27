@@ -1,0 +1,131 @@
+{
+ "meta": {
+  "pair_id": "10092_pos0",
+  "plan_id": "10092",
+  "split": "val",
+  "positive": true,
+  "n_changes": 3,
+  "change_types": [
+   "door_moved",
+   "partition_added"
+  ],
+  "before": {
+   "profile": "blur_jpeg",
+   "rotation_deg": 0.125,
+   "scale": 1.0023,
+   "shift_px": [
+    -3.6,
+    13.5
+   ],
+   "size": [
+    1400,
+    2418
+   ]
+  },
+  "after": {
+   "profile": "blur_jpeg",
+   "rotation_deg": -1.336,
+   "scale": 1.0479,
+   "shift_px": [
+    -16.1,
+    13.9
+   ],
+   "size": [
+    1400,
+    2418
+   ]
+  },
+  "transform_before_to_after": [
+   [
+    1.045154,
+    -0.026663,
+    -11.389673
+   ],
+   [
+    0.026663,
+    1.045154,
+    -73.425052
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "note": "bbox: [x0,y0,x1,y1] в пикселях соответствующей картинки; transform_before_to_after: 3x3, точки before -> after"
+ },
+ "changes": [
+  {
+   "id": 1,
+   "type": "door_moved",
+   "object_type": "door",
+   "operation": "moved",
+   "description_ru": "Дверь перемещена",
+   "uids_removed": [],
+   "uids_added": [],
+   "uids_moved": [
+    "door_1"
+   ],
+   "bbox_before": [
+    197.5,
+    766.4,
+    248.0,
+    939.0
+   ],
+   "bbox_after": [
+    174.9,
+    536.5,
+    231.5,
+    718.0
+   ]
+  },
+  {
+   "id": 2,
+   "type": "partition_added",
+   "object_type": "partition",
+   "operation": "added",
+   "description_ru": "Перегородка добавлена",
+   "uids_removed": [],
+   "uids_added": [
+    "partition_new1"
+   ],
+   "uids_moved": [],
+   "bbox_before": [
+    425.8,
+    579.8,
+    961.8,
+    610.7
+   ],
+   "bbox_after": [
+    417.4,
+    545.1,
+    978.3,
+    589.2
+   ]
+  },
+  {
+   "id": 3,
+   "type": "door_moved",
+   "object_type": "door",
+   "operation": "moved",
+   "description_ru": "Дверь перемещена",
+   "uids_removed": [],
+   "uids_added": [],
+   "uids_moved": [
+    "door_3"
+   ],
+   "bbox_before": [
+    632.0,
+    879.3,
+    808.9,
+    909.4
+   ],
+   "bbox_after": [
+    286.2,
+    854.9,
+    471.8,
+    890.3
+   ]
+  }
+ ]
+}
